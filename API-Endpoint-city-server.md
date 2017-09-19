@@ -1,4 +1,5 @@
-https://labs.basti.site/?beaconid=12312412412
+Endpoint: https://labs.basti.site/?beaconid=12312412412
+Current demo data: https://github.com/Rebstorm/dthack17/blob/master/smartampel/city-backend/xlight/demodata.csv
 
 States: 
 
