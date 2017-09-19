@@ -17,6 +17,12 @@ Wir entwickeln ein Ampelsystem, das Autofahrer*innen und Fußgänger*innen auf i
 - dreamofjapan.de
 - in der ID zurückgeleifert werden sollte der Straßenname 
 - In der Datenbank 
+  - ID 
+  - Straßenname
+  - AKtuelleer status
+  - Entfernung Ampel 
+  - GPS Koordinate der Ampel
+  - GPS Koordinate des Beacon 
 
 ## Die Empfängerapp 
 
