@@ -1,22 +1,32 @@
 https://labs.basti.site/?beaconid=12312412412
 
+States: 
+
+ - 0 = Traffic light off 
+ - 1 = Traffic light green
+ - 2 = Traffic light red 
+ - 3 = Traffic light yellow 
+ - 4 = Traffic light warnblink
+
 ```
 [{
-    "pk": null,
     "model": "xlight.trafficlight",
     "fields": {
-        "location_streetno": "100",
-        "current_status": 0,
-        "location_street": "Musterstra\u00dfe",
-        "beacon_light_distance": 0,
-        "beaconid": "asdasd"
-    }
+        "location_postcode": "53111",
+        "current_status": 1,
+        "beacon_light_distance": "3",
+        "location_streetno": "10",
+        "location_city": "Bonn",
+        "beaconid": "4d369ebe-9d3e-11e7-89b6-c73a344e7e7c",
+        "location_street": "Friedrichstra\u00dfe"
+    },
+    "pk": null
 }, {
-    "pk": null,
-    "model": "xlight.apierror",
+    "model": "xlight.apistatus",
     "fields": {
         "http_code": 200,
-        "error_message": "-"
-    }
+        "error_message": ""
+    },
+    "pk": null
 }]
 ```
