@@ -2,9 +2,12 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 
 # Übersicht
 
-## Bestandteile 
+## Bestandteile der smarten Ampel Prototyp 
+- iBeacon beim Ampel
+- Zentrale Stadtdatenbank
+- Empfängerapp 
 
-## Prototyp der smarten Ampel
+### iBeacon
 
 - RaspberryPi 3 als iBeacon
 - iBeacon sendet Ampelsignal aus
@@ -12,7 +15,7 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 - Orientierung und Co. wird native vom iBeacon gelöst 
 - Richtantenne, um die genaue Richtung der Ampel zu beeinflussen 
 
-## Die Stadtdatenbank 
+### Die Stadtdatenbank 
 
 - Backend mit Datenbank, dass die Zustände aller Ampel darstellt
 - Datenbank Lokation:  [https://labs.basti.site/?beaconid=12312412412](https://labs.basti.site/?beaconid=12312412412)
@@ -23,17 +26,18 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
   - Aktuelleer status
   - Entfernung Ampel 
  
-## Die Empfängerapp 
+### Die Empfängerapp 
 
 - Native Android-App
 - Background-Prozess ohne eigene Oberfläche 
 - Konfigurationsoberfläche
-  - Darstellugn der Notifacations 
-  - Nur Grün Ampel  / Grün/Rot Ampeln 
+  - Anwendungsmodus: Fußgänger, PKW, Eigenes
+  - Darstellung der Notifications 
+  - Nur Grün Ampel  oder Grün/Rot Ampeln darstellen
   - ..  
 ![Empfängerapp-IMG2](https://github.com/Rebstorm/dthack17/blob/master/smartampel/graphics/XLight_FrontEnd_2.png)
 
-## Mögliche Erweiterungen / Entwicklungen
+### Mögliche Erweiterungen / Entwicklungen
 
 - Fahrrad Modus
 - Temperatur, Luft Qualität Messen
