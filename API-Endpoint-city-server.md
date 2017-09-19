@@ -1,4 +1,6 @@
-Endpoint: https://labs.basti.site/?beaconid=8644d8ef-b649-4a86-b40f-382f89d0bcd0
+Endpoint: https://labs.basti.site/?beaconid=8644d8ef-b649-4a86-b40f-382f89d0bcd0 (full JSON)
+
+Endpoint C-friendly: https://labs.basti.site/?beaconid=8644d8ef-b649-4a86-b40f-382f89d0bcd0&raw=1 (returns only state as integer) 
 
 Current demo data: https://github.com/Rebstorm/dthack17/blob/master/smartampel/city-backend/xlight/demodata.csv
 
