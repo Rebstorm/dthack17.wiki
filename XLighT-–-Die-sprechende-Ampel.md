@@ -10,7 +10,7 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 
 ### Die Stadtdatenbank 
 
-- Backend mit Datenbank, dass die Zustände aller Ampel darstellt
+- Backend mit Datenbank, die die Zustände aller Ampel darstellt
 - Datenbank Lokation:  [https://labs.basti.site/?beaconid=12312412412](https://labs.basti.site/?beaconid=12312412412)
 - Hat ein Endpunkt die an die Empfängerapp für ID einen Ampelzustand liefert 
  
@@ -18,7 +18,7 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 
 - **RaspberryPi 3** als iBeacon
 - iBeacon sendet Ampel ID aus
-  - ID der Ampel, die zur ID in der Stadtdankenbank passt 
+  - ID der Ampel, die zur ID in der Stadtdatenbank passt 
 - Orientierung und Co. wird native vom iBeacon gelöst 
 - Richtantenne, um die genaue Richtung der Ampel zu beeinflussen 
 
@@ -63,6 +63,7 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 
 - Endpoint: https://labs.basti.site/?beaconid=12312412412
 - Current demo data: https://github.com/Rebstorm/dthack17/blob/master/smartampel/city-backend/xlight/demodata.csv
+- Lauft an SQL Lite
 - States:
 
        0 = Traffic light off
@@ -75,16 +76,16 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
   - Ampel ID 
   - Lokation
   - Aktueller status der Ampel
-  - Entfernung Ampel (für Zukunft entwicklungen.
-
- 
+  - Entfernung Ampel und Beacon (für Zukunft entwicklungen.
 
 ### Die Empfängerapp 
 
 - Konfigurationsoberfläche
   - Anwendungsmodus: Fußgänger, PKW, Eigenes
-    - Wie Profile konfigurierbar
+    - Modus funktioniert als Profile: erinnert den Konfiguration
     - Indikative zeichen wenn Modus aktiv: Ampel rot oder grün
-  - Notificationsmodus: 
+  - Notifikationsmodus: 
     - *Keine*, *Nur wenn Bildschirm ist aktiv*, *Immer* 
     - nur beim grünes Ampel, oder nur beim rotes Ampel, oder sowohl beim grünes als auch beim rotes Ampel
+    - Vibration: Ein / Aus
+    - Ton: Ein / Aus
