@@ -13,11 +13,6 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 - Backend mit Datenbank, dass die Zustände aller Ampel darstellt
 - Datenbank Lokation:  [https://labs.basti.site/?beaconid=12312412412](https://labs.basti.site/?beaconid=12312412412)
 - Hat ein Endpunkt die an die Empfängerapp für ID einen Ampelzustand liefert 
-- In der Datenbank 
-  - ID 
-  - Lokation
-  - Aktuelleer status
-  - Entfernung Ampel 
  
 ### iBeacon   
 
@@ -39,10 +34,10 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 - Konfigurationsoberfläche
   - Anwendungsmodus: Fußgänger, PKW, Eigenes
   - Notificationsmodus: 
-    - *Keine*, *Nur wenn Bildschirm ist aktiv*, *Immer* 
-    - nur beim grünes Ampel oder beim grün/rot Ampel, oder nur rotes Ampel 
-  - .. 
-- Widget um Anwendungsmodus zu ändern 
+  - Vibration einstellen
+  - Ton einstellen
+  - Service Status: ist es verfügbar? Wenn ja, Lokationstatus darstellen 
+- Widget: um Anwendungsmodus zu ändern 
 ![Empfängerapp-IMG2](https://github.com/Rebstorm/dthack17/blob/master/smartampel/graphics/XLight_FrontEnd_2.png)
 
 ### Mögliche Erweiterungen / Entwicklungen
@@ -53,17 +48,43 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 - Bi-Direktional Kommunikation
   - Priorisierung
   - Emergency Ampel Change (Polizei, Rettungswagen, etc.)
+  - Datenbank für Beacons
+    - Beacon ID
+    - Beacon status (health check)
+    - Ampel ID
 - Kommunikation mit Google Waze API - Verkehrsstatus Update
-- Routenoptimierung durch Ampelinformation 
+- Routenoptimierung durch Ampelinformation
+- Informationen an Selbstfahrende Automobile 
+ 
 
 # Detaillierte Beschreibung
+
+### Die Stadtdatenbank
+
+- Endpoint: https://labs.basti.site/?beaconid=12312412412
+- Current demo data: https://github.com/Rebstorm/dthack17/blob/master/smartampel/city-backend/xlight/demodata.csv
+- States:
+
+       0 = Traffic light off
+       1 = Traffic light green
+       2 = Traffic light red
+       3 = Traffic light yellow
+       4 = Traffic light warnblink
+
+- In der Datenbank sind:
+  - Ampel ID 
+  - Lokation
+  - Aktueller status der Ampel
+  - Entfernung Ampel (für Zukunft entwicklungen.
+
+ 
 
 ### Die Empfängerapp 
 
 - Konfigurationsoberfläche
   - Anwendungsmodus: Fußgänger, PKW, Eigenes
-    - Als profilen einstellbar
-    - Indikative zeichen wenn aktiv: rot oder grün
+    - Wie Profile konfigurierbar
+    - Indikative zeichen wenn Modus aktiv: Ampel rot oder grün
   - Notificationsmodus: 
     - *Keine*, *Nur wenn Bildschirm ist aktiv*, *Immer* 
-    - nur beim grünes Ampel oder beim grün/rot Ampel, oder nur rotes Ampel 
+    - nur beim grünes Ampel, oder nur beim rotes Ampel, oder sowohl beim grünes als auch beim rotes Ampel
