@@ -1,4 +1,4 @@
-Wir entwickeln ein Ampelsystem, das Autofahrer*innen und Fußgänger*innen auf ihrem Smartphone informiert, wenn ihre Ampel Grün wird.
+Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahrer*innen und Fußgänger*innen auf ihrem Smartphone über eine einfache Push-Nachricht informiert, sobald ihre Ampel Grün wird. Somit wird das Problem aufgegriffen, dass sehr viele Verkehrsteilnehmer während der Wartezeit an der Ampel auf ihr Smartphone schauen. 
 
 # Bestandteile 
 
