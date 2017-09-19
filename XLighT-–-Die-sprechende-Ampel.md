@@ -1,11 +1,13 @@
 Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahrer*innen* und Fußgänger*innen* auf ihrem Smartphone über eine einfache Push-Nachricht informiert, sobald ihre Ampel Grün wird. Somit wird das Problem aufgegriffen, dass sehr viele Verkehrsteilnehmer während der Wartezeit an der Ampel auf ihr Smartphone schauen, und hilft die sehbehinderte bei der Orientierung.  
 
-# Bestandteile 
+# Übersicht
+
+## Bestandteile 
 
 ## Prototyp der smarten Ampel
 
 - RaspberryPi 3 als iBeacon
-- iBeacon sendet Ampelsignal aus (Fussgängerampel)
+- iBeacon sendet Ampelsignal aus
   - ID der Ampel, die zur ID in der Stadtdankenbank passt 
 - Orientierung und Co. wird native vom iBeacon gelöst 
 - Richtantenne, um die genaue Richtung der Ampel zu beeinflussen 
@@ -13,17 +15,14 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
 ## Die Stadtdatenbank 
 
 - Backend mit Datenbank, dass die Zustände aller Ampel darstellt
-- Datenbank Lokation:  
+- Datenbank Lokation:  [https://labs.basti.site/?beaconid=12312412412](https://labs.basti.site/?beaconid=12312412412)
 - Hat ein Endpunkt die an die Empfängerapp für ID einen Ampelzustand liefert 
-- in der ID zurückgeleifert werden sollte der Straßenname 
 - In der Datenbank 
   - ID 
-  - Straßenname
+  - Lokation
   - Aktuelleer status
   - Entfernung Ampel 
-  - GPS Koordinate der Ampel
-  - GPS Koordinate des Beacon 
-
+ 
 ## Die Empfängerapp 
 
 - Native Android-App
