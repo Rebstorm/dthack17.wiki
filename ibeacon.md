@@ -1,4 +1,7 @@
 Unsere UUID: 8644D8EFB6494A86B40F382F89D0BCD0
+
+8644D8EF-B649-4A86-B40F-382F89D0BCD0
+
 # setup
     apt update 
     apt upgrade 
