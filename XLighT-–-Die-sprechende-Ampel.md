@@ -38,6 +38,9 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
   - Ton einstellen
   - Service Status: ist es verfügbar? Wenn ja, Lokationstatus darstellen 
 - Widget: um Anwendungsmodus zu ändern 
+
+- Benutzeroberfläche:
+
 ![Empfängerapp-IMG2](https://github.com/Rebstorm/dthack17/blob/master/smartampel/graphics/XLight_FrontEnd_2.png)
 
 ### Mögliche Erweiterungen / Entwicklungen
@@ -54,7 +57,11 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
     - Ampel ID
 - Kommunikation mit Google Waze API - Verkehrsstatus Update
 - Routenoptimierung durch Ampelinformation
-- Informationen an Selbstfahrende Automobile 
+- Informationen an Selbstfahrende Automobile
+- Mehrere Datenbanken:
+    - APP sendet Lokationsinfo an Backend Server
+    - Backend Server delegiert Lokationsspezifische Datenbank zu User Session zu
+    - Lokationsinfo wird am Konfigurationsoberfläche dargestellt  
  
 
 # Detaillierte Beschreibung
@@ -87,5 +94,6 @@ Wir entwickeln eine günstige Ampelnachrüstung für die SmartCity, das Autofahr
   - Notifikationsmodus: 
     - *Keine*, *Nur wenn Bildschirm ist aktiv*, *Immer* 
     - nur beim grünes Ampel, oder nur beim rotes Ampel, oder sowohl beim grünes als auch beim rotes Ampel
-    - Vibration: Ein / Aus
-    - Ton: Ein / Aus
+  - Vibration: Ein / Aus
+  - Ton: Ein / Aus
+  - Service Status: ob es mit Zentral Server verbunden ist
